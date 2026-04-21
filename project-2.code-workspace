@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "project-2",
+			"path": "."
+		},
+		{
+			"name": "images",
+			"path": "../../../Downloads/images_aabd/images"
+		}
+	],
+	"settings": {}
+}

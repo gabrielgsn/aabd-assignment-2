@@ -1,0 +1,33 @@
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.ipynb_checkpoints
+*.pyc
+
+# Modelos e outputs grandes
+models/*.pth
+# outputs/*.png
+# outputs/*.jpg
+
+# Dados grandes (se tiver)
+data/*.zip
+*.h5
+*.pt
+data/images/*.jpg
+data/images/*.jpeg
+
+
+# Ambiente virtual
+.venv/
+venv/
+env/
+*.env
+
+# MacOS
+.DS_Store
+
+CLAUDE.md
+
+.claude
+
+data
